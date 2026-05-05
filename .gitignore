@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Models & caches (large / reproducible separately)
+*.pth
+*.pt
+*.onnx
+cache/
+
+# Dataset images (often large — add via release or Git LFS if needed)
+data/**/*
+!data/SeaTurtleIDHeads/annotations.csv
+!data/**/*.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
